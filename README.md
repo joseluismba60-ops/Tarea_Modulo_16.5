@@ -15,15 +15,12 @@ esperados.
 
 ## LoginTest
 <img width="1366" height="725" alt="imagen" src="https://github.com/user-attachments/assets/90cdab90-ad53-4f3b-859b-496f47aee0c5" />
-<img width="1366" height="727" alt="imagen" src="https://github.com/user-attachments/assets/85babbee-9e4c-4902-89e0-f33795d53183" />
-<img width="1366" height="729" alt="imagen" src="https://github.com/user-attachments/assets/69d37706-d9d8-468f-8101-9b96372dff60" />
+
 
 
 ## InventoryTest
 <img width="1366" height="729" alt="imagen" src="https://github.com/user-attachments/assets/7d7a3d54-a829-4447-88a5-594e29904633" />
-<img width="1366" height="730" alt="imagen" src="https://github.com/user-attachments/assets/986825e9-f403-4c01-ab7e-41830d5473fc" />
-<img width="1366" height="729" alt="imagen" src="https://github.com/user-attachments/assets/6c9d1598-1e25-4d6b-94f2-41b4d778364f" />
-<img width="1366" height="730" alt="imagen" src="https://github.com/user-attachments/assets/22587b63-01fc-4eac-bc9f-f4241b882e42" />
+
 
 ## Paginas (Page Object Model)
 El proyecto está estructurado siguiendo el patrón de diseño Page Object Model (POM), el cual permite separar 
